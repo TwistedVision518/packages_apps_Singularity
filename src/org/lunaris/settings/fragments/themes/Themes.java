@@ -60,11 +60,12 @@ public class Themes extends SettingsPreferenceFragment implements
     private static final String KEY_WIFI_ICON_STYLE = "wifi_icon_style";
     private static final String KEY_QUICKSWITCH = "quickswitch";
     private static final String KEY_SHOW_VOLUME_PERCENTAGE = "show_volume_percentage";
-    private static final String KEY_AXION_VOLUME_STYLE = "axion_volume_style";
+    private static final String KEY_AXION_VOLUME_STYLE = "compose_volume_style";
 
     private static final int VOLUME_TYPE_AXION = 0;
     private static final int VOLUME_TYPE_REDESIGNED = 1;
     private static final int VOLUME_TYPE_STOCK = 2;
+    private static final int VOLUME_TYPE_MIST = 3;
 
     private Preference mShowCutoutForce;
     private Preference mSmartPixels;
